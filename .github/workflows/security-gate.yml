@@ -119,5 +119,3 @@ jobs:
           semgrep scan --config auto --error app/
 
 
-      - name: Run scanner
-        run: nonexistent-security-tool
